@@ -60,7 +60,7 @@ done
 iconutil -c icns "$ICONSET" -o "$RES/AppIcon.icns"
 
 # Keep Espressif's signature intact when signing the enclosing app.
-lipo -verify_arch arm64 "$HELPER"
+lipo "$HELPER" -verify_arch arm64
 codesign --verify --strict "$HELPER"
 codesign --force --sign - "$APP"
 codesign --verify --deep --strict "$APP"
