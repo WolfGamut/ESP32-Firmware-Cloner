@@ -6,6 +6,15 @@ A native Mac app to back up, restore and compare raw flash images on compatible 
 
 **Apple Silicon only (M-series).** The app targets macOS 11 or later, including macOS 15. The deployment target is not a guarantee that every OS and board combination has been tested.
 
+<a href="docs/screenshots/main-window.png"><img src="docs/screenshots/main-window.png" width="760" alt="ESP32 Firmware Cloner in dark mode with device, backup, write, verification and activity controls"></a>
+
+<details>
+<summary>View the chip selection menu</summary>
+
+<a href="docs/screenshots/chip-selection.png"><img src="docs/screenshots/chip-selection.png" width="680" alt="Chip menu with Auto detect selected and the available ESP32 variants and ESP8266 listed"></a>
+
+</details>
+
 ## Open the app
 
 Unzip `ESP32-Firmware-Cloner-arm64.zip`, move **ESP32 Firmware Cloner.app** to Applications and double-click it. Wait for **esptool ready**. You can run **Check esptool** without plugging in a board.
